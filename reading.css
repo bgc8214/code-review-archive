@@ -1,0 +1,18 @@
+.wrap .hero h1,.wrap .sec,.reading-title {letter-spacing:0}
+.wrap .hero p {max-width:48rem;line-height:1.8;word-break:keep-all}
+#view-concepts,#view-cases {max-width:58rem;margin-inline:auto}
+.concepts {gap:0;border-top:2px solid var(--ink)}
+.concepts .concept {border:0;border-bottom:1px solid var(--hair-strong);border-radius:0;background:transparent}
+.concepts .concept>summary {padding:20px 8px;align-items:center}
+.reading-term,.review-note>small {font-size:12px;font-weight:650;color:var(--muted)}
+.reading-title {margin:5px 0;font-size:18px;font-weight:650;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.reading-by {font-size:13px;color:var(--muted)}
+.concepts .c-body {padding:4px 12px 26px;overflow-wrap:anywhere}
+.concepts .c-body .block {max-width:46rem;margin:24px auto 0}
+.concepts .c-body p,.review-note blockquote {line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+.review-note {margin:14px 0 22px}
+.review-note blockquote {margin:8px 0;padding:3px 14px;border-left:3px solid #519487;font-size:16px}
+.review-note>details,.review-note>a {font-size:13px;margin-top:8px}
+.review-note>details summary {cursor:pointer;color:var(--muted)}
+.review-note .original {white-space:pre-wrap}
+@media(max-width:600px){.concepts .concept>summary {grid-template-columns:minmax(0,1fr) auto;gap:8px}.reading-title{font-size:16px}.concepts .c-body{padding-inline:4px}}

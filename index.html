@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KTC4 멘토링 아카이브 — 16주</title>
+<meta name="description" content="카카오테크 캠퍼스 4기, 1단계 KanaMate 6주와 2단계 팀 프로젝트 10주. 과제·내 리뷰·학생 반응을 주차별로 되짚는 곳.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reader.css">
+<link rel="stylesheet" href="reading.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="brand">KTC4 <span>멘토링 아카이브</span></div>
+  <div class="nav-tabs" role="tablist">
+    <button class="tab" role="tab" data-view="home" aria-selected="true">16주</button>
+    <button class="tab" role="tab" data-view="weeks" aria-selected="false">주차별</button>
+    <button class="tab" role="tab" data-view="voice" aria-selected="false">내 리뷰 사전</button>
+    <button class="tab" role="tab" data-view="concepts" aria-selected="false">개념 사전</button>
+    <button class="tab" role="tab" data-view="cases" aria-selected="false">사례</button>
+    <button class="tab" role="tab" data-view="mentors" aria-selected="false">다른 멘토</button>
+    <button class="tab" role="tab" data-view="teams" aria-selected="false">원문</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- 홈: 16주 -->
+  <section class="view on" id="view-home">
+    <header class="hero">
+      <div class="eyebrow">카카오테크 캠퍼스 4기 · 멘토 백규철</div>
+      <h1>멘토의 리뷰 노트</h1>
+      <p>KanaMate 6주와 팀 프로젝트 10주 동안, 어떤 질문을 건넸고 어디까지 확인한 뒤 승인했을까.</p>
+    </header>
+    <section class="reader" aria-label="리뷰 사례와 원문">
+      <h2>다시 읽는 리뷰</h2>
+      <details open><summary>6주차 · 같은 뜻으로 물었는데 왜 한쪽만 답했을까?</summary>
+      <p>“공유 일정 보여줘”에는 목록이 나왔지만, “외부 팀원들 일정 조회해줘”에는 이름이나 기간을 알려 달라는 답이 돌아왔다. 두 요청 모두 Kana에 도착했다. 차이는 그다음이었다. 후자의 경우에는 이전 대화만 검색하고 정작 일정 목록은 읽지 않았다.</p>
+      <p><strong>어디까지 확인했나</strong> 첫 수정 후에도 같은 문장을 세 번 넣자 세 번 모두 되물었다. 이름 없는 조회의 기본 도구를 바꾼 뒤에는 세 번 모두 공유 일정 목록을 읽고 실제 일정을 답했다. 이때 승인했다. 도구가 등록됐는지, 호출됐는지, 그 결과로 질문에 답했는지는 각각 다른 확인이다.</p>
+      <a href="https://github.com/kakaotechcampus-4/chungnam-clone/pull/202#discussion_r3740631638">재실행 결과와 학생 답변 ↗</a></details>
+      <details><summary>4주차 · 검색 결과가 있어도 답변에 쓰면 안 되는 경우</summary>
+      <p>학생은 몇 번의 검색에서 나온 거리값만 보고 임계값을 정하면 관련 문서까지 놓칠 수 있다고 설명했다. 멘토는 숫자를 정해 주는 대신 “화성 여행 보험”처럼 저장된 자료와 무관한 질문을 넣어보자고 했다.</p>
+      <p><strong>무엇을 비교할까</strong> 검색 도구가 돌려준 문서와 모델이 최종 답변의 근거로 사용한 문서를 나란히 본다. 관련 문서가 없는 요청과, 단어는 다르지만 의미는 같은 요청을 함께 시험하면 임계값을 낮추거나 높였을 때 무엇을 놓치는지 이야기할 수 있다.</p>
+      <a href="https://github.com/kakaotechcampus-4/pusan-clone/pull/123#discussion_r3640271186">임계값을 논의한 리뷰 ↗</a></details>
+      <details><summary>1주차 · 첫 리뷰에서 승인한 사례</summary><p>충남대 #44에서 학생은 일정 ID를 이미 반환하고 있었다. 멘토는 이 값이 왜 필요한지 학생이 설명해 보도록 했다. 수집 기록에 남은 멘토 리뷰는 Approve 한 번이다. 2주차부터 적용한 첫 Request Changes 규칙과 구분해서 읽을 사례다.</p><a href="https://github.com/kakaotechcampus-4/chungnam-clone/pull/44">첫 리뷰 원문 ↗</a></details>
+      <h2>1단계 리뷰 원문 찾기</h2>
+      <form id="readerFilters"><label>주차<select id="rw"></select></label><label>학교<select id="rs"></select></label><label>리뷰어<select id="ra"></select></label><label>본문 검색<input type="search" id="rq" placeholder="예: 임계값"></label></form>
+      <p id="readerCount" aria-live="polite"></p><div id="readerList"></div><button id="readerMore" type="button">더 보기</button>
+    </section>
+
+    <div class="grid g4" id="homeStats"></div>
+
+    <h2 class="sec">16주 궤적</h2>
+    <p class="sub">막대는 그 주에 제가 쓴 글자 수입니다. 누르면 그 주차로 갑니다.</p>
+    <div class="timeline" id="timeline"></div>
+
+    <h2 class="sec">두 단계는 이렇게 달랐습니다</h2>
+    <div class="grid g2" id="phaseCards"></div>
+
+    <h2 class="sec">어디부터 볼까</h2>
+    <div class="grid g3" id="homeGuide"></div>
+  </section>
+
+  <!-- 주차별 -->
+  <section class="view" id="view-weeks">
+    <header class="hero compact">
+      <div class="eyebrow">핵심</div>
+      <h1>주차별</h1>
+      <p>과제가 뭐였나 → 학생이 낸 것 → 내가 뭐라 했나 → 어떻게 됐나.</p>
+    </header>
+    <div class="weekbar" id="weekBar"></div>
+    <div id="weekBody"></div>
+  </section>
+
+  <!-- 내 리뷰 사전 -->
+  <section class="view" id="view-voice">
+    <header class="hero compact">
+      <div class="eyebrow">어휘집</div>
+      <h1>내 리뷰 사전</h1>
+      <p>상황별로 제가 실제로 쓴 문장입니다. 내년에 비슷한 상황이 오면 여기서 꺼내 쓰면 됩니다.</p>
+    </header>
+    <div class="filters" id="voiceFilters"></div>
+    <div id="voiceBody"></div>
+  </section>
+
+  <!-- 개념 사전 -->
+  <section class="view" id="view-concepts">
+    <header class="hero compact">
+      <div class="eyebrow">기술</div>
+      <h1>개념 사전</h1>
+      <p>같은 코드를 봐도 멘토마다 먼저 묻는 게 다릅니다. 내가 어떤 질문을 남겼는지, 다른 멘토는 어디를 한 번 더 짚었는지 같이 읽어봅니다.</p>
+    </header>
+    <div class="filters" id="conceptFilters"></div>
+    <div id="conceptList"></div>
+    <h2 class="sec">기술 용어 밖에서 짚은 것</h2>
+    <div id="atlasExtras" class="concepts"></div>
+  </section>
+
+  <!-- 사례 -->
+  <section class="view" id="view-cases">
+    <header class="hero compact">
+      <div class="eyebrow">깊게 읽기</div>
+      <h1>사례</h1>
+      <p>내가 실제로 남긴 말부터 읽고, 같은 문제를 다른 멘토는 어떻게 봤는지 비교합니다.</p>
+    </header>
+    <h2 class="sec">같은 문제, 다른 질문</h2>
+    <div id="atlasTrails" class="concepts"></div>
+    <h2 class="sec">멘토들이 리뷰에서 건넨 읽을거리</h2>
+    <p>어떤 질문에 이 자료를 건넸을까요? 1·2단계 댓글을 읽고 당시 상황을 정리했습니다. 같은 주소는 하나로 묶었고, 원문을 펼치면 각 PR에서 오간 얘기를 확인할 수 있습니다.</p>
+    <div class="filters"><label>작성자 <select id="refWho"><option value="">모두</option><option value="mine">내 리뷰</option><option value="other">다른 멘토</option></select></label><label>자료 찾기 <input type="search" id="refQuery" placeholder="멘토 이름, 글 제목, 사이트"></label></div>
+    <p id="refCount" aria-live="polite"></p><div id="refList"></div>
+    <h2 class="sec">내 리뷰에서 시작하기</h2>
+    <p><a href="NEXT_REVIEW.md">다음 기수 리뷰용 에이전트 가이드</a></p>
+    <div id="myStudyCases" class="concepts"></div>
+    <h2 class="sec">다른 멘토의 사례</h2>
+    <div class="filters" id="caseFilters"></div>
+    <div id="caseList"></div>
+    <h2 class="sec">두 단계의 리뷰 원문</h2>
+    <p>사례로 엮지 않은 글도 찾을 수 있습니다. 관련 표현이 없다는 것과 그 문제를 보지 않았다는 것은 다릅니다.</p>
+    <form id="atlasForm" class="filters"><label>단계 <select name="stage"><option value="">전체</option><option value="1">1단계</option><option value="2">2단계</option></select></label><label>멘토 <select name="author"><option value="">전체</option></select></label><label>분류 <select name="scope"><option value="">전체</option><option value="none">관련 표현 미분류</option></select></label><label>본문 <input name="query" type="search" placeholder="예: 키보드"></label></form>
+    <p id="atlasCount" aria-live="polite"></p><div id="atlasList"></div>
+  </section>
+
+  <!-- 다른 멘토 -->
+  <section class="view" id="view-mentors">
+    <header class="hero compact">
+      <div class="eyebrow">비교</div>
+      <h1>다른 멘토 23명</h1>
+      <p>2단계에서 다른 팀을 맡은 멘토들. 열 제목을 누르면 정렬하고, 보라색이 내 행입니다.</p>
+    </header>
+    <div class="tablewrap scroll-x">
+      <table id="mentorTable"><thead><tr id="mentorHead"></tr></thead><tbody id="mentorBody"></tbody></table>
+    </div>
+    <p class="sub" style="margin-top:14px">멘토 판별: 그 저장소에 커밋이 없으면서 <code>main</code> 대상 PR을 리뷰한 사람.</p>
+  </section>
+
+  <!-- 원문 -->
+  <section class="view" id="view-teams">
+    <header class="hero compact">
+      <div class="eyebrow">원문</div>
+      <h1>팀·PR 색인</h1>
+      <p>2단계 24팀 228개 PR. 숫자는 그 PR에 멘토가 남긴 글의 수입니다.</p>
+    </header>
+    <div class="grid g2" id="teamList"></div>
+  </section>
+
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" aria-hidden="true"><div class="sheet-in" id="sheetIn"></div></aside>
+
+<script src="data/course.js"></script>
+<script src="data/weeks.js"></script>
+<script src="data/voice.js"></script>
+<script src="data/concepts.js"></script>
+<script src="data/concept-evidence.js"></script>
+<script src="data/review-study.js"></script>
+<script src="reading.js"></script>
+<script src="atlas-data.js"></script>
+<script src="atlas.js"></script>
+<script src="references.js"></script>
+<script src="data/cases.js"></script>
+<script src="data/mentors.js"></script>
+<script src="data/teams.js"></script>
+<script src="app.js"></script>
+<script src="reader-data.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>

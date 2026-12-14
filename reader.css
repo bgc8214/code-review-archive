@@ -1,0 +1,11 @@
+.reader{max-width:84ch;margin:0 auto 4rem;color:var(--text,inherit)}
+.reader h2{margin:2.5rem 0 1rem;font-size:1.5rem}
+.reader details{border-top:1px solid currentColor;padding:.9rem 0}
+.reader summary{cursor:pointer;font-weight:650;line-height:1.6;overflow-wrap:anywhere}
+.reader details p{line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere;margin:.8rem 0}
+.reader a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.reader form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,2fr);gap:.7rem}
+.reader label{font-size:.83rem;display:grid;gap:.35rem}
+.reader select,.reader input,.reader button{font:inherit;color:inherit;background:var(--bg,Canvas);border:1px solid currentColor;padding:.55rem;border-radius:4px;min-width:0}
+.reader button{cursor:pointer}
+@media(max-width:650px){.reader form{grid-template-columns:1fr 1fr}}
